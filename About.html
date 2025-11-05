@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta http-equiv="X-UA-Compatible" content="ie=edge">
+		<link rel="stylesheet" href="">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,wght@0,200;0,300;0,400;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,600;1,700;1,800;1,900&amp;display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="./css/core.min.css">
+		<link rel="stylesheet" href="./css/main.min.css">
+		<title></title>
+	</head>
+	<body>
+		<header>
+			<div class="header"><a href="/"> <img class="lozad" src="./img/logo.png" alt=""></a>
+				<nav class="flex gap-base"></nav>
+				<ul class=" xl:flex hidden gap-14 justify-between items-center pr-0 2xl:px-19">
+					<li><a class="item-navbar" href="/">Trang chủ </a></li>
+					<li><a class="item-navbar" href="/">Giới thiệu</a></li>
+					<li class="relative" id="steelToggle"><a class="item-navbar" href="javascript:void(0)">Thép không rỉ<i class="fa-solid fa-caret-down ml-2"></i></a>
+						<div class="absolute left-0 translate-y-10 top-full hidden bg-white shadow-xl rounded-lg overflow-hidden xl:rem:w-[500px]" id="steelDropdown">
+							<div class="tabslet-header grid grid-cols-2">
+								<ul class=" tabslet-tab bg-primary-1 text-white flex flex-col py-6">
+									<li class="py-5 px-6 cursor-pointer active"><a class="flex justify-between items-center w-full" href="#tab-1"> <span>Inox 304</span><i class="fa-solid fa-angle-right"></i></a></li>
+									<li class="py-5 px-6 cursor-pointer"><a class="flex justify-between items-center w-full" href="#tab-2"> <span>Inox 316</span><i class="fa-solid fa-angle-right"></i></a></li>
+									<li class="py-5 px-6 cursor-pointer"><a class="flex justify-between items-center w-full" href="#tab-3"><span>Inox 201</span><i class="fa-solid fa-angle-right"></i></a></li>
+									<li class="py-5 px-6 cursor-pointer"><a class="flex justify-between items-center w-full" href="#tab-4"><span>Inox 430</span><i class="fa-solid fa-angle-right"></i></a></li>
+									<li class="py-5 px-6 cursor-pointer"><a class="flex justify-between items-center w-full" href="#tab-5"><span>Inox 310s</span><i class="fa-solid fa-angle-right"></i></a></li>
+									<li class="py-5 px-6 cursor-pointer3"><a class="flex justify-between items-center w-full" href="#tab-6"> <span>Inox Duplex</span><i class="fa-solid fa-angle-right"></i></a></li>
+								</ul>
+								<ul class="bg-white text-gray-700 px-4 py-6">
+									<li class="tabslet-content" id="tab-1">
+										<h3 class="font-semibold mb-2">Inox 304</h3>
+										<ul class="space-y-4">
+											<li>Inox Tấm</li>
+											<li>Inox Cuộn</li>
+											<li>Ống hộp</li>
+											<li>Cây đặc (láp)</li>
+											<li>Thanh La-U-V-V-Lục giác</li>
+										</ul>
+									</li>
+									<li class="tabslet-content" id="tab-2">
+										<h3 class="font-semibold mb-2">Inox 316</h3>
+										<ul class="space-y-1">
+											<li>Tấm</li>
+											<li>Cuộn</li>
+											<li>Ống hộp</li>
+										</ul>
+									</li>
+									<li class="tabslet-content" id="tab-3">
+										<h3 class="font-semibold mb-2">Inox 201</h3>
+										<ul class="space-y-1">
+											<li>Cuộn</li>
+											<li>Ống hộp</li>
+											<li>Cây đặc</li>
+										</ul>
+									</li>
+									<li class="tabslet-content" id="tab-4">
+										<h3 class="font-semibold mb-2">Inox 430</h3>
+										<ul class="space-y-1">
+											<li>La</li>
+											<li>U</li>
+											<li>V</li>
+										</ul>
+									</li>
+									<li class="tabslet-content" id="tab-5">
+										<h3 class="font-semibold mb-2">Inox 310s</h3>
+										<ul class="space-y-1">
+											<li>Cuộn</li>
+											<li>Ống</li>
+										</ul>
+									</li>
+									<li class="tabslet-content" id="tab-6">
+										<h3 class="font-semibold mb-2">Inox Duplex</h3>
+										<ul class="space-y-1">
+											<li>Tấm</li>
+											<li>Ống</li>
+											<li>Thanh đặc</li>
+										</ul>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</li>
+					<li><a class="item-navbar" href="/">Dịch vụ </a></li>
+					<li><a class="item-navbar" href="/">Tin tức </a></li>
+					<li><a class="item-navbar" href="/">Hỗ trợ </a></li>
+					<li><a class="item-navbar" href="/">Liên hệ</a></li>
+				</ul>
+				<ul class="flex gap-5 items-center justify-end xl:pr-0 md:pr-5 ">
+					<li class="sm:flex hidden items-center border rounded-2 overflow-hidden text-gray-700 text-base px-4 py-2 space-x-3 border-gray-700" id="searchBox"><i class="fa-regular fa-magnifying-glass cursor-pointer" id="searchIcon"></i>
+						<input class="flex-1 focus:outline-none hidden md:block" id="searchInput" type="text" placeholder="Tìm kiếm">
+					</li>
+					<li class="relative sm:flex hidden gap-3 items-center text-base">
+						 <i class="fa-light fa-globe text-primary-1"></i>
+						<div><a class="flex items-center" id="langToggle" href="javascript:void(0)"><span>VN</span><i class="fa-solid fa-caret-down ml-2"></i></a>
+							<ul class="absolute right-0 mt-1 -translate-x-1 hidden w-full bg-white border rounded-md shadow-md z-50" id="langMenu">
+								<li class="langHeader flex justify-center -translate-x-1er items-center gap-2 px-3 py-2 hover:bg-gray-100 cursor-pointer">VN</li>
+								<li class="langHeader flex justify-center items-center gap-2 px-3 py-2 hover:bg-gray-100 cursor-pointer">EN</li>
+							</ul>
+						</div>
+					</li>
+					<div class="header-hambuger"><span></span><span></span><span></span>
+						<div id="pulseMe">
+							<div class="bar left"></div>
+							<div class="bar top"></div>
+							<div class="bar right"></div>
+							<div class="bar bottom"></div>
+						</div>
+					</div>
+				</ul>
+			</div>
+			<div class="mobile-menu">
+				<div class="mobile-menu-content">
+					<div class="mobile-search">
+						<input class="search-input" type="text" placeholder="Tìm kiếm...">
+						<button><i class="fa-regular fa-magnifying-glass"></i></button>
+					</div>
+					<ul class="mobile-nav">
+						<li><a href=""> trang chu</a></li>
+						<li><a href="">gioi thieu </a></li>
+						<li class="dropdown"><span class="dropdown-toggle">Kỹ thuật – Công nghệ<i class="fa-regular fa-chevron-down"></i></span>
+							<ul class="dropdown-menu">
+								<li><a href="#">Kiến thức nền tảng</a></li>
+								<li><a href="#">Khoa học ứng dụng</a></li>
+								<li><a href="#">Kỹ thuật đại cương</a></li>
+							</ul>
+						</li>
+						<li><a href="">dich vu </a></li>
+						<li><a href=""> tin tuc </a></li>
+						<li><a href=""> ho tro </a></li>
+						<li><a href=""> lien he</a></li>
+					</ul>
+				</div>
+			</div>
+		</header>
+		<main>
+		</main>
+		<footer>
+			<div class="bg-primary-1 container-px-60 grid grid-cols-12 gap-base py-6">
+				<div class=" col-span-10 flex lg:flex-row flex-col lg:gap-base gap-2 text-white">
+					<div class="flex flex-col gap-2">
+						<h4 class="text h4">Đăng kí nhận bản tin</h4>
+						<p class="text-base">Nhập email để nhận thông báo mới nhất từ chúng tôi</p>
+					</div>
+					<form class="relative border border-white/30 text-base flex-1 bg-primary-1 h-full" action="" method="post"> 
+						<input class="bg-transparent focus:outline-none w-full h-full pl-5 pr-base" type="email" name="" placeholder="Email">
+						<button class="absolute top-1/2 -translate-y-1/2 right-5" type="submit">
+							 <i class="fa-light fa-paper-plane-top"></i></button>
+					</form>
+				</div>
+				<div class="social-media col-span-2"><i class="fa-brands fa-facebook-f"></i>
+<i class="fa-brands fa-youtube"></i>
+<i class="fa-brands fa-x-twitter"></i>
+				</div>
+			</div>
+			<div class="container-px-60 grid lg:grid-cols-12 md:grid-cols-6 grid-cols-3 gap-base py-base">
+				<div class="col-span-3 flex flex-col gap-4 lg:w-3/4 w-full">
+					<h5 class="font-bold text-h5">Ullamco qui dolor cillum sunt aute tempor.</h5>
+					<div class="flex gap-2">
+						 <i class="fa-solid fa-location-dot"></i>something</div>
+					<div class="flex gap-2">
+						 <i class="fa-solid fa-location-dot"></i>something</div>
+					<div class="flex gap-2">
+						 <i class="fa-solid fa-location-dot"></i>something</div>
+					<div class="flex gap-2">
+						 <i class="fa-solid fa-location-dot"></i>something</div>
+				</div>
+				<div class="col-span-3 flex flex-col gap-4 lg:w-3/4 w-full">
+					<h5 class="font-bold text-h5">Exercitation est in elit labore minim duis labore mollit.</h5>
+					<div class="flex gap-2">
+						 <i class="fa-solid fa-location-dot"></i>something </div>
+					<div class="flex gap-2">
+						 <i class="fa-solid fa-location-dot"></i>something </div>
+					<div class="flex gap-2">
+						 <i class="fa-solid fa-location-dot"></i>something </div>
+					<div class="flex gap-2">
+						 <i class="fa-solid fa-location-dot"></i>something </div>
+				</div>
+				<div class="col-span-3 flex flex-col gap-4 lg:w-3/4 w-full">
+					<h5 class="font-bold text-h5">Velit magna ad veniam occaecat sunt sint minim consectetur sunt nostrud.</h5>
+					<div class="flex gap-2">
+						 <i class="fa-solid fa-location-dot"></i>something </div>
+					<div class="flex gap-2">
+						 <i class="fa-solid fa-location-dot"></i>something </div>
+					<div class="flex gap-2">
+						 <i class="fa-solid fa-location-dot"></i>something </div>
+					<div class="flex gap-2">
+						 <i class="fa-solid fa-location-dot"></i>something </div>
+				</div>
+				<div class="col-span-3 flex flex-col gap-4 lg:w-3/4 w-full">
+					<h5 class="font-bold text-h5">Et veniam deserunt in cupidatat aute aliqua mollit.</h5>
+					<div class="flex gap-2">
+						 <i class="fa-solid fa-location-dot"></i>something </div>
+					<div class="flex gap-2">
+						 <i class="fa-solid fa-location-dot"></i>something </div>
+					<div class="flex gap-2">
+						 <i class="fa-solid fa-location-dot"></i>something </div>
+					<div class="flex gap-2">
+						 <i class="fa-solid fa-location-dot"></i>something </div>
+				</div>
+			</div>
+			<div class="container-px-60 bg-gray-700 py-5 text-white text-base"> 
+				<p class="text-base">© 2025 Inox Bình Tân. All Rights Reserved. Thiết kế web bởi Cánh Cam. </p>
+			</div>
+		</footer>
+		<script src="./js/core.min.js"></script>
+		<script src="./js/main.min.js"></script>
+	</body>
+</html>

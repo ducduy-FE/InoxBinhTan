@@ -1,0 +1,1037 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta http-equiv="X-UA-Compatible" content="ie=edge">
+		<link rel="stylesheet" href="">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,wght@0,200;0,300;0,400;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,600;1,700;1,800;1,900&amp;display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="./css/core.min.css">
+		<link rel="stylesheet" href="./css/main.min.css">
+		<title></title>
+	</head>
+	<body>
+		<header>
+			<div class="header"><a href="/"> <img class="lozad" src="./img/logo.png" alt=""></a>
+				<nav class="flex gap-base"></nav>
+				<ul class=" xl:flex hidden gap-14 justify-between items-center pr-0 2xl:px-19">
+					<li><a class="item-navbar" href="/">Trang chủ </a></li>
+					<li><a class="item-navbar" href="/">Giới thiệu</a></li>
+					<li class="relative" id="steelToggle"><a class="item-navbar" href="javascript:void(0)">Thép không rỉ<i class="fa-solid fa-caret-down ml-2"></i></a>
+						<div class="absolute left-0 translate-y-10 top-full hidden bg-white shadow-xl rounded-lg overflow-hidden xl:rem:w-[500px]" id="steelDropdown">
+							<div class="tabslet-header grid grid-cols-2">
+								<ul class=" tabslet-tab bg-primary-1 text-white flex flex-col py-6">
+									<li class="py-5 px-6 cursor-pointer active"><a class="flex justify-between items-center w-full" href="#tab-1"> <span>Inox 304</span><i class="fa-solid fa-angle-right"></i></a></li>
+									<li class="py-5 px-6 cursor-pointer"><a class="flex justify-between items-center w-full" href="#tab-2"> <span>Inox 316</span><i class="fa-solid fa-angle-right"></i></a></li>
+									<li class="py-5 px-6 cursor-pointer"><a class="flex justify-between items-center w-full" href="#tab-3"><span>Inox 201</span><i class="fa-solid fa-angle-right"></i></a></li>
+									<li class="py-5 px-6 cursor-pointer"><a class="flex justify-between items-center w-full" href="#tab-4"><span>Inox 430</span><i class="fa-solid fa-angle-right"></i></a></li>
+									<li class="py-5 px-6 cursor-pointer"><a class="flex justify-between items-center w-full" href="#tab-5"><span>Inox 310s</span><i class="fa-solid fa-angle-right"></i></a></li>
+									<li class="py-5 px-6 cursor-pointer3"><a class="flex justify-between items-center w-full" href="#tab-6"> <span>Inox Duplex</span><i class="fa-solid fa-angle-right"></i></a></li>
+								</ul>
+								<ul class="bg-white text-gray-700 px-4 py-6">
+									<li class="tabslet-content" id="tab-1">
+										<h3 class="font-semibold mb-2">Inox 304</h3>
+										<ul class="space-y-4">
+											<li>Inox Tấm</li>
+											<li>Inox Cuộn</li>
+											<li>Ống hộp</li>
+											<li>Cây đặc (láp)</li>
+											<li>Thanh La-U-V-V-Lục giác</li>
+										</ul>
+									</li>
+									<li class="tabslet-content" id="tab-2">
+										<h3 class="font-semibold mb-2">Inox 316</h3>
+										<ul class="space-y-1">
+											<li>Tấm</li>
+											<li>Cuộn</li>
+											<li>Ống hộp</li>
+										</ul>
+									</li>
+									<li class="tabslet-content" id="tab-3">
+										<h3 class="font-semibold mb-2">Inox 201</h3>
+										<ul class="space-y-1">
+											<li>Cuộn</li>
+											<li>Ống hộp</li>
+											<li>Cây đặc</li>
+										</ul>
+									</li>
+									<li class="tabslet-content" id="tab-4">
+										<h3 class="font-semibold mb-2">Inox 430</h3>
+										<ul class="space-y-1">
+											<li>La</li>
+											<li>U</li>
+											<li>V</li>
+										</ul>
+									</li>
+									<li class="tabslet-content" id="tab-5">
+										<h3 class="font-semibold mb-2">Inox 310s</h3>
+										<ul class="space-y-1">
+											<li>Cuộn</li>
+											<li>Ống</li>
+										</ul>
+									</li>
+									<li class="tabslet-content" id="tab-6">
+										<h3 class="font-semibold mb-2">Inox Duplex</h3>
+										<ul class="space-y-1">
+											<li>Tấm</li>
+											<li>Ống</li>
+											<li>Thanh đặc</li>
+										</ul>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</li>
+					<li><a class="item-navbar" href="/">Dịch vụ </a></li>
+					<li><a class="item-navbar" href="/">Tin tức </a></li>
+					<li><a class="item-navbar" href="/">Hỗ trợ </a></li>
+					<li><a class="item-navbar" href="/">Liên hệ</a></li>
+				</ul>
+				<ul class="flex gap-5 items-center justify-end xl:pr-0 md:pr-5 ">
+					<li class="sm:flex hidden items-center border rounded-2 overflow-hidden text-gray-700 text-base px-4 py-2 space-x-3 border-gray-700" id="searchBox"><i class="fa-regular fa-magnifying-glass cursor-pointer" id="searchIcon"></i>
+						<input class="flex-1 focus:outline-none hidden md:block" id="searchInput" type="text" placeholder="Tìm kiếm">
+					</li>
+					<li class="relative sm:flex hidden gap-3 items-center text-base">
+						 <i class="fa-light fa-globe text-primary-1"></i>
+						<div><a class="flex items-center" id="langToggle" href="javascript:void(0)"><span>VN</span><i class="fa-solid fa-caret-down ml-2"></i></a>
+							<ul class="absolute right-0 mt-1 -translate-x-1 hidden w-full bg-white border rounded-md shadow-md z-50" id="langMenu">
+								<li class="langHeader flex justify-center -translate-x-1er items-center gap-2 px-3 py-2 hover:bg-gray-100 cursor-pointer">VN</li>
+								<li class="langHeader flex justify-center items-center gap-2 px-3 py-2 hover:bg-gray-100 cursor-pointer">EN</li>
+							</ul>
+						</div>
+					</li>
+					<div class="header-hambuger"><span></span><span></span><span></span>
+						<div id="pulseMe">
+							<div class="bar left"></div>
+							<div class="bar top"></div>
+							<div class="bar right"></div>
+							<div class="bar bottom"></div>
+						</div>
+					</div>
+				</ul>
+			</div>
+			<div class="mobile-menu">
+				<div class="mobile-menu-content">
+					<div class="mobile-search">
+						<input class="search-input" type="text" placeholder="Tìm kiếm...">
+						<button><i class="fa-regular fa-magnifying-glass"></i></button>
+					</div>
+					<ul class="mobile-nav">
+						<li><a href=""> trang chu</a></li>
+						<li><a href="">gioi thieu </a></li>
+						<li class="dropdown"><span class="dropdown-toggle">Kỹ thuật – Công nghệ<i class="fa-regular fa-chevron-down"></i></span>
+							<ul class="dropdown-menu">
+								<li><a href="#">Kiến thức nền tảng</a></li>
+								<li><a href="#">Khoa học ứng dụng</a></li>
+								<li><a href="#">Kỹ thuật đại cương</a></li>
+							</ul>
+						</li>
+						<li><a href="">dich vu </a></li>
+						<li><a href=""> tin tuc </a></li>
+						<li><a href=""> ho tro </a></li>
+						<li><a href=""> lien he</a></li>
+					</ul>
+				</div>
+			</div>
+		</header>
+		<main>
+			<section class="section-home-banner swiper">
+				<div class="swiper-wrapper">
+					<div class="swiper-slide">
+						<div class="-lg:rem:h-[700px] img-ratio md:ratio:pt-[650_1920] ratio:pt-[1150_1920] "><img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+						</div>
+					</div>
+					<div class="swiper-slide">
+						<div class="-lg:rem:h-[700px] img-ratio md:ratio:pt-[650_1920] ratio:pt-[1150_1920] "><img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+						</div>
+					</div>
+					<div class="swiper-slide">
+						<div class="-lg:rem:h-[700px] img-ratio md:ratio:pt-[650_1920] ratio:pt-[1150_1920] "><img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+						</div>
+					</div>
+				</div>
+				<div class="swiper-pagination"></div>
+				<div class="absolute xl:bottom-19 bottom-5 xl:left-20 left-5 z-1 flex flex-col-reverse gap-base ">
+					<div class="flex xl:gap-base gap-5">
+						<div class="btn-pagination btn-prev"><i class="fa-solid fa-arrow-left"></i></div>
+						<div class="btn-pagination btn-next"><i class="fa-solid fa-arrow-right"></i></div>
+					</div>
+					<div class="title-h1">
+						<h1>Mollit cupidatat enim pariatur ipsum occaecat ea ea aliqua minim.</h1>
+					</div>
+				</div>
+			</section>
+			<section class="section-py section-bg">
+				<div class="grid grid-cols-12 gap-base">
+					<div class="lg:col-span-5 col-span-full flex flex-col justify-between">
+						<div class="flex flex-col gap-base items-start"> 
+							<div class="flex flex-col gap-5">
+								<h1 class="text-h1 text-primary-1">Giới thiệu về doanh nghiệp</h1>
+								<p class="text-h5 line-clamp-3"><span class="font-semibold text-primary-1">Công ty thương mại Inox Bình Tân </span>Lorem et aliquip sint aute irure consectetur cupidatat. Est tempor Lorem sit consequat. Esse cupidatat enim laborum laboris minim cupidatat cillum labore consequat fugiat ex veniam. Fugiat qui deserunt eiusmod sunt voluptate labore excepteur aute magna officia incididunt est. Excepteur consectetur id magna eu enim pariatur ipsum ullamco reprehenderit ut in officia.|</p>
+								<p class="text-h5 line-clamp-4"><span class="font-semibold text-primary-1">Công ty thương mại Inox Bình Tân </span>Adipisicing exercitation in Lorem aliqua consectetur. Enim cillum nulla in ex aliqua ut duis cillum adipisicing ex anim tempor adipisicing. Est cupidatat excepteur duis do officia. Magna ullamco nulla proident pariatur dolor ad ex duis dolor fugiat velit sit sunt anim.</p>
+							</div><a class="btn-outline" href="/">Xem them</a>
+						</div>
+						<div class="img-ratio ratio:pt-[430_730]"><img class="lozad" src="./img/logo-sil.png" alt=""></div>
+					</div>
+					<div class="lg:col-start-7 col-span-full lg:col-span-6 xl:pl-base pl-0 grid grid-cols-3">
+						<div class="col-span-1 md:p-5 p-2 aspect-square bg-gray-100 flex justify-center items-center text-center">
+							<h2 class="text-h3 font-bold text-gray-950">Các con số nổi bật</h2>
+						</div>
+						<div class="col-span-1 md:p-5 p-2 aspect-square bg-primary-1 flex justify-center items-center text-center">
+							<h2 class="xl:text-7xl md:text-64 text-h3 font-bold text-white">1000+</h2>
+						</div>
+						<div class="col-span-1 md:p-5 p-2 aspect-square bg-gray-700 flex justify-center items-center text-center">
+							<h2 class="text-h5 text-white font-normal">Trung bình mỗi năm công ty phục vụ 1000 lượt khách </h2>
+						</div>
+						<div class="col-span-1 md:p-5 p-2 aspect-square bg-primary-1 flex justify-center items-center text-center">
+							<h2 class="xl:text-7xl md:text-64 text-h3 font-bold text-white">1000+</h2>
+						</div>
+						<div class="col-span-1 md:p-5 p-2 aspect-square bg-gray-700 flex justify-center items-center text-center">
+							<h2 class="text-h5 text-white font-normal line-clamp-4">Công ty cung cấp hàng hóa trên 41 tỉnh thành trong nước</h2>
+						</div>
+						<div class="col-span-1 aspect-square ">
+							<div class="img-ratio ratio:pt-[270_270]"><img class="lozad" src="./img/1.jpg" alt=""></div>
+						</div>
+						<div class="col-span-1 aspect-square">
+							<div class="img-ratio ratio:pt-[270_270]"><img class="lozad" src="./img/1.jpg" alt=""></div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<section>
+				<div class="bg-primary-1 md:hidden flex px-4 items-center text-white "> 
+					<h1 class="text-h1 font-bold">Dich vu</h1>
+				</div>
+				<div class="flex">
+					<div class="bg-primary-1 lg:rem:w-[calc(480/1920*100rem)] md:flex hidden xl:px-15 px-4  items-center text-white "> 
+						<h1 class="text-h1 font-bold">Dich vu</h1>
+					</div>
+					<div class="swiper swiper-service group -sm:w-1/2">
+						<div class="swiper-wrapper">
+							<div class="swiper-slide">
+								<div class="img-ratio ratio:pt-[850_720] rem:h-[720px]"><img class="lozad object-cover" src="./img/1.jpg" alt=""></div>
+							</div>
+							<div class="swiper-slide">
+								<div class="img-ratio ratio:pt-[850_720] rem:h-[720px]"><img class="lozad object-cover" src="./img/1.jpg" alt=""></div>
+							</div>
+							<div class="swiper-slide">
+								<div class="img-ratio ratio:pt-[850_720] rem:h-[720px]"><img class="lozad object-cover" src="./img/1.jpg" alt=""></div>
+							</div>
+							<div class="swiper-slide">
+								<div class="img-ratio ratio:pt-[850_720] rem:h-[720px]"><img class="lozad object-cover" src="./img/1.jpg" alt=""></div>
+							</div>
+							<div class="swiper-slide">
+								<div class="img-ratio ratio:pt-[850_720] rem:h-[720px]"><img class="lozad object-cover" src="./img/1.jpg" alt=""></div>
+							</div>
+							<div class="swiper-slide">
+								<div class="img-ratio ratio:pt-[850_720] rem:h-[720px]"><img class="lozad object-cover" src="./img/1.jpg" alt=""></div>
+							</div>
+						</div>
+						<div class="swiper-pagination"></div>
+						<div class="bg-title-service">
+							<div class="title-service">
+								<h1 class="absolute -top-5 left-1/2 -translate-x-1/2 bg-primary-1 rounded-2 p-2 text-center">something</h1>
+								<div class="flex flex-col gap-5 pt-5 w-full">
+									<p>something</p>
+									<p>something</p>
+									<p>something</p>
+									<p>something</p>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="swiper swiper-service group -sm:w-1/2">
+						<div class="swiper-wrapper">
+							<div class="swiper-slide">
+								<div class="img-ratio ratio:pt-[850_720] rem:h-[720px]"><img class="lozad object-cover" src="./img/1.jpg" alt=""></div>
+							</div>
+							<div class="swiper-slide">
+								<div class="img-ratio ratio:pt-[850_720] rem:h-[720px]"><img class="lozad object-cover" src="./img/1.jpg" alt=""></div>
+							</div>
+							<div class="swiper-slide">
+								<div class="img-ratio ratio:pt-[850_720] rem:h-[720px]"><img class="lozad object-cover" src="./img/1.jpg" alt=""></div>
+							</div>
+							<div class="swiper-slide">
+								<div class="img-ratio ratio:pt-[850_720] rem:h-[720px]"><img class="lozad object-cover" src="./img/1.jpg" alt=""></div>
+							</div>
+							<div class="swiper-slide">
+								<div class="img-ratio ratio:pt-[850_720] rem:h-[720px]"><img class="lozad object-cover" src="./img/1.jpg" alt=""></div>
+							</div>
+							<div class="swiper-slide">
+								<div class="img-ratio ratio:pt-[850_720] rem:h-[720px]"><img class="lozad object-cover" src="./img/1.jpg" alt=""></div>
+							</div>
+						</div>
+						<div class="swiper-pagination"></div>
+						<div class="bg-title-service">
+							<div class="title-service">
+								<h1 class="absolute -top-5 left-1/2 -translate-x-1/2 bg-primary-1 rounded-2 p-2 text-center">something</h1>
+								<div class="flex flex-col gap-5 pt-5 w-full">
+									<p>something</p>
+									<p>something</p>
+									<p>something</p>
+									<p>something</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<section class="section-py container-px-60 flex flex-col gap-base">
+				<div class="w-full flex justify-between">
+					<h1 class="text-h1 text-primary-1">Thép không gỉ</h1>
+					<div class=" flex gap-3 justify-between swiper-pagination right-15 -sm:hidden">
+						<div class="btn-navigation btn-navigation-prev"><i class="fa-light fa-arrow-left"></i></div>
+						<div class="btn-navigation btn-navigation-next"><i class="fa-light fa-arrow-right"></i></div>
+					</div>
+				</div>
+				<div class="wrap" data-toggle="tabslet">
+					<div class="border-b">
+						<ul class="tabslet-tab">
+							<li class="active"><a href="#tab1">something</a></li>
+							<li><a href="#tab2">something</a></li>
+							<li><a href="#tab3">something</a></li>
+							<li><a href="#tab4">something</a></li>
+						</ul>
+					</div>
+					<div class="tabslet-content active" id="tab1">
+						<div class="swiper swiper-product"> 
+							<div class="swiper-wrapper">
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="tabslet-content active" id="tab2">
+						<div class="swiper swiper-product"> 
+							<div class="swiper-wrapper">
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="tabslet-content active" id="tab3">
+						<div class="swiper swiper-product"> 
+							<div class="swiper-wrapper">
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="tabslet-content active" id="tab4">
+						<div class="swiper swiper-product"> 
+							<div class="swiper-wrapper">
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="flex flex-col col-span-1 shadow-xl">
+										<div class="img-ratio ratio:pt-[430_430]"> <img class="lozad undefined" data-src="./img/1.jpg" alt=""/>
+										</div>
+										<div class="title-product"> 
+											<div class="name-product"> 
+												<h4>Magna veniam cillum  </h4>
+											</div><a class="btn-outline" href="/">Xem them</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<section class="container-px-60 py-base bg-gray-50">
+				<div class="title-section-5">
+					<h1>Tại sao thép không gỉ lại bền vững</h1>
+				</div>
+				<div class="py-base swiper swiper-product">
+					<div class="swiper-wrapper">
+						<div class="swiper-slide">
+							<div class="item-commit">
+								<div class="aspect-square rem:w-[60px]"><img class="lozad" src="./img/Icon.png" alt=""></div>
+								<h4>Occaecat id ea aute </h4>
+								<p>Khả năng chống ăn mòn và lớp oxit crom bảo vệ của thép không gỉ đảm bảo tuổi thọ kéo dài, giảm nhu cầu thay thế thường xuyên và giảm tác động đến môi trường.</p>
+							</div>
+						</div>
+						<div class="swiper-slide">
+							<div class="item-commit">
+								<div class="aspect-square rem:w-[60px]"><img class="lozad" src="./img/Icon.png" alt=""></div>
+								<h4>Occaecat id ea aute </h4>
+								<p>Khả năng chống ăn mòn và lớp oxit crom bảo vệ của thép không gỉ đảm bảo tuổi thọ kéo dài, giảm nhu cầu thay thế thường xuyên và giảm tác động đến môi trường.</p>
+							</div>
+						</div>
+						<div class="swiper-slide">
+							<div class="item-commit">
+								<div class="aspect-square rem:w-[60px]"><img class="lozad" src="./img/Icon.png" alt=""></div>
+								<h4>Occaecat id ea aute </h4>
+								<p>Khả năng chống ăn mòn và lớp oxit crom bảo vệ của thép không gỉ đảm bảo tuổi thọ kéo dài, giảm nhu cầu thay thế thường xuyên và giảm tác động đến môi trường.</p>
+							</div>
+						</div>
+						<div class="swiper-slide">
+							<div class="item-commit">
+								<div class="aspect-square rem:w-[60px]"><img class="lozad" src="./img/Icon.png" alt=""></div>
+								<h4>Occaecat id ea aute </h4>
+								<p>Khả năng chống ăn mòn và lớp oxit crom bảo vệ của thép không gỉ đảm bảo tuổi thọ kéo dài, giảm nhu cầu thay thế thường xuyên và giảm tác động đến môi trường.</p>
+							</div>
+						</div>
+						<div class="swiper-slide">
+							<div class="item-commit">
+								<div class="aspect-square rem:w-[60px]"><img class="lozad" src="./img/Icon.png" alt=""></div>
+								<h4>Occaecat id ea aute </h4>
+								<p>Khả năng chống ăn mòn và lớp oxit crom bảo vệ của thép không gỉ đảm bảo tuổi thọ kéo dài, giảm nhu cầu thay thế thường xuyên và giảm tác động đến môi trường.</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<section class="section-py flex flex-col gap-20">
+				<div class="container-px-60 flex flex-col gap-base">
+					<div class="flex justify-between">
+						<h1 class="text-h1 text-primary-1">Tin tức</h1><a class="btn-outline" href="/">Xem them</a>
+					</div>
+					<div class="grid grid-cols-2 gap-base">
+						<div class=" relative group hover:bg-primary-1 xl:col-span-1 col-span-full flex bg-gray-700">
+							<div> 
+								<div class="overflow-hidden aspect-square rem:w-[350px] img-ratio ratio:pt-[350_350]"><img class="lozad object-cover hover:scale-115" data-src="./img/1.jpg" alt=""/>
+								</div>
+							</div>
+							<div class=" text-white flex flex-col gap-2 px-base py-base">
+								<h4 class="text-h4">Ex incididunt dolor ea Lorem ad ipsum.</h4>
+								<p class="text-base">Sunt incididunt elit nostrud ea Lorem consequat exercitation esse exercitation tempor. Amet officia et sint dolor aute mollit dolor pariatur nostrud dolor exercitation. Ullamco aliqua esse et ullamco tempor. Sunt deserunt laboris ipsum occaecat ipsum pariatur laboris consequat et tempor ad enim occaecat.</p>
+							</div>
+							<div class="absolute bottom-0 right-0 bg-primary-1 text-white group-hover:bg-primary flex flex-col px-3 py-1 items-center divide-y-3 capitalize"><span class=" text-h4 px-2">20</span><span>th12</span></div>
+						</div>
+						<div class=" relative group hover:bg-primary-1 xl:col-span-1 col-span-full flex bg-gray-700">
+							<div> 
+								<div class="overflow-hidden aspect-square rem:w-[350px] img-ratio ratio:pt-[350_350]"><img class="lozad object-cover hover:scale-115" data-src="./img/1.jpg" alt=""/>
+								</div>
+							</div>
+							<div class=" text-white flex flex-col gap-2 px-base py-base">
+								<h4 class="text-h4">Ex incididunt dolor ea Lorem ad ipsum.</h4>
+								<p class="text-base">Sunt incididunt elit nostrud ea Lorem consequat exercitation esse exercitation tempor. Amet officia et sint dolor aute mollit dolor pariatur nostrud dolor exercitation. Ullamco aliqua esse et ullamco tempor. Sunt deserunt laboris ipsum occaecat ipsum pariatur laboris consequat et tempor ad enim occaecat.</p>
+							</div>
+							<div class="absolute bottom-0 right-0 bg-primary-1 text-white group-hover:bg-primary flex flex-col px-3 py-1 items-center divide-y-3 capitalize"><span class=" text-h4 px-2">20</span><span>th12</span></div>
+						</div>
+					</div>
+					<div class="swiper swiper-section-6">
+						<div class="swiper-wrapper">
+							<div class="swiper-slide">
+								<div class="flex items-start group">
+									<div class="bg-primary-1 text-white group-hover:bg-primary flex flex-col px-3 py-1 items-center divide-y-3 capitalize"><span class=" text-h4 px-2">20</span><span>th12</span></div>
+									<div class="flex flex-col gap-2 border-r px-5">
+										<h3 class="text-h3">Magna proident consectetur aliqua dolor ex eiusmod ad laborum.</h3>
+										<p class="text-h5 text-gray-700 line-clamp-3">Reprehenderit proident tempor quis non culpa elit et nostrud mollit elit esse deserunt. Enim excepteur nisi amet commodo mollit nisi deserunt cupidatat proident. Non dolore qui eiusmod dolore do duis consequat ullamco nulla. Nostrud sunt consectetur irure in ex tempor exercitation do proident aliqua ad velit.</p>
+									</div>
+								</div>
+							</div>
+							<div class="swiper-slide">
+								<div class="flex items-start group">
+									<div class="bg-primary-1 text-white group-hover:bg-primary flex flex-col px-3 py-1 items-center divide-y-3 capitalize"><span class=" text-h4 px-2">20</span><span>th12</span></div>
+									<div class="flex flex-col gap-2 border-r px-5">
+										<h3 class="text-h3">Magna proident consectetur aliqua dolor ex eiusmod ad laborum.</h3>
+										<p class="text-h5 text-gray-700 line-clamp-3">Reprehenderit proident tempor quis non culpa elit et nostrud mollit elit esse deserunt. Enim excepteur nisi amet commodo mollit nisi deserunt cupidatat proident. Non dolore qui eiusmod dolore do duis consequat ullamco nulla. Nostrud sunt consectetur irure in ex tempor exercitation do proident aliqua ad velit.</p>
+									</div>
+								</div>
+							</div>
+							<div class="swiper-slide">
+								<div class="flex items-start group">
+									<div class="bg-primary-1 text-white group-hover:bg-primary flex flex-col px-3 py-1 items-center divide-y-3 capitalize"><span class=" text-h4 px-2">20</span><span>th12</span></div>
+									<div class="flex flex-col gap-2 border-r px-5">
+										<h3 class="text-h3">Magna proident consectetur aliqua dolor ex eiusmod ad laborum.</h3>
+										<p class="text-h5 text-gray-700 line-clamp-3">Reprehenderit proident tempor quis non culpa elit et nostrud mollit elit esse deserunt. Enim excepteur nisi amet commodo mollit nisi deserunt cupidatat proident. Non dolore qui eiusmod dolore do duis consequat ullamco nulla. Nostrud sunt consectetur irure in ex tempor exercitation do proident aliqua ad velit.</p>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="section-recent">
+					<div class="slider-text">
+						<div class="list">
+							<div class="item">
+								<div class="rem:w-[160px]">
+									<div class="img-ratio ratio:pt-[100_160]"><img class="lozad object-cover" src="./img/logo-1.png" alt=""></div>
+								</div>
+							</div>
+							<div class="item">
+								<div class="rem:w-[160px]">
+									<div class="img-ratio ratio:pt-[100_160]"><img class="lozad object-cover" src="./img/logo-2.png" alt=""></div>
+								</div>
+							</div>
+							<div class="item">
+								<div class="rem:w-[160px]">
+									<div class="img-ratio ratio:pt-[100_160]"><img class="lozad object-cover" src="./img/logo-3.png" alt=""></div>
+								</div>
+							</div>
+							<div class="item">
+								<div class="rem:w-[160px]">
+									<div class="img-ratio ratio:pt-[100_160]"><img class="lozad object-cover" src="./img/logo-4.png" alt=""></div>
+								</div>
+							</div>
+							<div class="item">
+								<div class="rem:w-[160px]">
+									<div class="img-ratio ratio:pt-[100_160]"><img class="lozad object-cover" src="./img/logo-5.png" alt=""></div>
+								</div>
+							</div>
+							<div class="item">
+								<div class="rem:w-[160px]">
+									<div class="img-ratio ratio:pt-[100_160]"><img class="lozad object-cover" src="./img/logo-6.png" alt=""></div>
+								</div>
+							</div>
+							<div class="item">
+								<div class="rem:w-[160px]">
+									<div class="img-ratio ratio:pt-[100_160]"><img class="lozad object-cover" src="./img/logo-7.png" alt=""></div>
+								</div>
+							</div>
+							<div class="item">
+								<div class="rem:w-[160px]">
+									<div class="img-ratio ratio:pt-[100_160]"><img class="lozad object-cover" src="./img/logo-1.png" alt=""></div>
+								</div>
+							</div>
+							<div class="item">
+								<div class="rem:w-[160px]">
+									<div class="img-ratio ratio:pt-[100_160]"><img class="lozad object-cover" src="./img/logo-2.png" alt=""></div>
+								</div>
+							</div>
+							<div class="item">
+								<div class="rem:w-[160px]">
+									<div class="img-ratio ratio:pt-[100_160]"><img class="lozad object-cover" src="./img/logo-3.png" alt=""></div>
+								</div>
+							</div>
+							<div class="item">
+								<div class="rem:w-[160px]">
+									<div class="img-ratio ratio:pt-[100_160]"><img class="lozad object-cover" src="./img/logo-4.png" alt=""></div>
+								</div>
+							</div>
+							<div class="item">
+								<div class="rem:w-[160px]">
+									<div class="img-ratio ratio:pt-[100_160]"><img class="lozad object-cover" src="./img/logo-5.png" alt=""></div>
+								</div>
+							</div>
+							<div class="item">
+								<div class="rem:w-[160px]">
+									<div class="img-ratio ratio:pt-[100_160]"><img class="lozad object-cover" src="./img/logo-6.png" alt=""></div>
+								</div>
+							</div>
+							<div class="item">
+								<div class="rem:w-[160px]">
+									<div class="img-ratio ratio:pt-[100_160]"><img class="lozad object-cover" src="./img/logo-7.png" alt=""></div>
+								</div>
+							</div>
+							<div class="item">
+								<div class="rem:w-[160px]">
+									<div class="img-ratio ratio:pt-[100_160]"><img class="lozad object-cover" src="./img/logo-1.png" alt=""></div>
+								</div>
+							</div>
+							<div class="item">
+								<div class="rem:w-[160px]">
+									<div class="img-ratio ratio:pt-[100_160]"><img class="lozad object-cover" src="./img/logo-2.png" alt=""></div>
+								</div>
+							</div>
+							<div class="item">
+								<div class="rem:w-[160px]">
+									<div class="img-ratio ratio:pt-[100_160]"><img class="lozad object-cover" src="./img/logo-3.png" alt=""></div>
+								</div>
+							</div>
+							<div class="item">
+								<div class="rem:w-[160px]">
+									<div class="img-ratio ratio:pt-[100_160]"><img class="lozad object-cover" src="./img/logo-4.png" alt=""></div>
+								</div>
+							</div>
+							<div class="item">
+								<div class="rem:w-[160px]">
+									<div class="img-ratio ratio:pt-[100_160]"><img class="lozad object-cover" src="./img/logo-5.png" alt=""></div>
+								</div>
+							</div>
+							<div class="item">
+								<div class="rem:w-[160px]">
+									<div class="img-ratio ratio:pt-[100_160]"><img class="lozad object-cover" src="./img/logo-6.png" alt=""></div>
+								</div>
+							</div>
+							<div class="item">
+								<div class="rem:w-[160px]">
+									<div class="img-ratio ratio:pt-[100_160]"><img class="lozad object-cover" src="./img/logo-7.png" alt=""></div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<section>
+				<div class="grid lg:grid-cols-2 grid-cols-1 items-center">
+					<div class="img-ratio ratio:pt-[710_960] lg:block hidden"><img class="lozad object-cover" data-src="./img/1.jpg" alt=""/>
+					</div>
+					<div class="px-15 py-15 flex flex-col gap-6 justify-center ">
+						<h1 class="text-h1 text-primary-1">Liên hệ & Tư vấn</h1>
+						<p class="text-h5 text-gray-950">Fugiat commodo ullamco voluptate consequat culpa qui dolor eiusmod pariatur. Incididunt nostrud eiusmod eiusmod adipisicing veniam mollit aute cillum anim nisi ea in labore.</p>
+						<form class="grid grid-cols-2 gap-4 " action="">
+							<input class=" focus:outline-none border border-gray-500 py-3 px-7 rounded-full" type="text" placeholder="Họ và tên" required>
+							<input class="border border-gray-500 py-3 px-7 rounded-full" type="text" placeholder="Số điện thoại" required>
+							<input class="border border-gray-500 py-3 px-7 rounded-full" type="email" placeholder="Email" required>
+							<input class="border border-gray-500 py-3 px-7 rounded-full" type="text" placeholder="Tiêu đề">
+							<textarea class="col-span-full border border-gray-500 py-3 px-7 rounded-2" name="" placeholder="Nội dung" required></textarea>
+							<div class=" flex lg:flex-row flex-col lg:justify-between justify-start col-span-full lg:items-center items-start rem:max-h-[70px]">
+								<div class="recaptcha-box rem:max-h-[70px]">
+									<label class="checkbox">
+										<input type="checkbox" required><span>Tôi không phải là người máy</span>
+									</label>
+									<div class="recaptcha-logo">
+										<div class="aspect-square rem:w-[20px]"><img class="lozad object-cover" src="https://www.gstatic.com/recaptcha/api2/logo_48.png" alt="reCAPTCHA"></div><span>reCAPTCHA</span>
+									</div>
+								</div>
+								<button class="px-4 py-3 bg-primary-3 rounded-1 text-white text-center text-lg -lg:flex-1" type="submit">Gửi</button>
+							</div>
+						</form>
+					</div>
+				</div>
+			</section>
+		</main>
+		<footer>
+			<div class="bg-primary-1 container-px-60 grid grid-cols-12 gap-base py-6">
+				<div class=" col-span-10 flex lg:flex-row flex-col lg:gap-base gap-2 text-white">
+					<div class="flex flex-col gap-2">
+						<h4 class="text h4">Đăng kí nhận bản tin</h4>
+						<p class="text-base">Nhập email để nhận thông báo mới nhất từ chúng tôi</p>
+					</div>
+					<form class="relative border border-white/30 text-base flex-1 bg-primary-1 h-full" action="" method="post"> 
+						<input class="bg-transparent focus:outline-none w-full h-full pl-5 pr-base" type="email" name="" placeholder="Email">
+						<button class="absolute top-1/2 -translate-y-1/2 right-5" type="submit">
+							 <i class="fa-light fa-paper-plane-top"></i></button>
+					</form>
+				</div>
+				<div class="social-media col-span-2"><i class="fa-brands fa-facebook-f"></i>
+<i class="fa-brands fa-youtube"></i>
+<i class="fa-brands fa-x-twitter"></i>
+				</div>
+			</div>
+			<div class="container-px-60 grid lg:grid-cols-12 md:grid-cols-6 grid-cols-3 gap-base py-base">
+				<div class="col-span-3 flex flex-col gap-4 lg:w-3/4 w-full">
+					<h5 class="font-bold text-h5">Ullamco qui dolor cillum sunt aute tempor.</h5>
+					<div class="flex gap-2">
+						 <i class="fa-solid fa-location-dot"></i>something</div>
+					<div class="flex gap-2">
+						 <i class="fa-solid fa-location-dot"></i>something</div>
+					<div class="flex gap-2">
+						 <i class="fa-solid fa-location-dot"></i>something</div>
+					<div class="flex gap-2">
+						 <i class="fa-solid fa-location-dot"></i>something</div>
+				</div>
+				<div class="col-span-3 flex flex-col gap-4 lg:w-3/4 w-full">
+					<h5 class="font-bold text-h5">Exercitation est in elit labore minim duis labore mollit.</h5>
+					<div class="flex gap-2">
+						 <i class="fa-solid fa-location-dot"></i>something </div>
+					<div class="flex gap-2">
+						 <i class="fa-solid fa-location-dot"></i>something </div>
+					<div class="flex gap-2">
+						 <i class="fa-solid fa-location-dot"></i>something </div>
+					<div class="flex gap-2">
+						 <i class="fa-solid fa-location-dot"></i>something </div>
+				</div>
+				<div class="col-span-3 flex flex-col gap-4 lg:w-3/4 w-full">
+					<h5 class="font-bold text-h5">Velit magna ad veniam occaecat sunt sint minim consectetur sunt nostrud.</h5>
+					<div class="flex gap-2">
+						 <i class="fa-solid fa-location-dot"></i>something </div>
+					<div class="flex gap-2">
+						 <i class="fa-solid fa-location-dot"></i>something </div>
+					<div class="flex gap-2">
+						 <i class="fa-solid fa-location-dot"></i>something </div>
+					<div class="flex gap-2">
+						 <i class="fa-solid fa-location-dot"></i>something </div>
+				</div>
+				<div class="col-span-3 flex flex-col gap-4 lg:w-3/4 w-full">
+					<h5 class="font-bold text-h5">Et veniam deserunt in cupidatat aute aliqua mollit.</h5>
+					<div class="flex gap-2">
+						 <i class="fa-solid fa-location-dot"></i>something </div>
+					<div class="flex gap-2">
+						 <i class="fa-solid fa-location-dot"></i>something </div>
+					<div class="flex gap-2">
+						 <i class="fa-solid fa-location-dot"></i>something </div>
+					<div class="flex gap-2">
+						 <i class="fa-solid fa-location-dot"></i>something </div>
+				</div>
+			</div>
+			<div class="container-px-60 bg-gray-700 py-5 text-white text-base"> 
+				<p class="text-base">© 2025 Inox Bình Tân. All Rights Reserved. Thiết kế web bởi Cánh Cam. </p>
+			</div>
+		</footer>
+		<script src="./js/core.min.js"></script>
+		<script src="./js/main.min.js"></script>
+	</body>
+</html>
